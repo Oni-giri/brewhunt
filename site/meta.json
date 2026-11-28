@@ -1,6 +1,6 @@
 {
 "analytics":{"d30":{"end":"2026-11-28","start":"2026-10-29"},"d365":{"end":"2026-11-28","start":"2025-11-28"},"d90":{"end":"2026-11-28","start":"2026-08-30"}},
-"counts":{"casks":7856,"community":2934,"formulae":8747,"taps":100},
+"counts":{"casks":7856,"community":2934,"formulae":8748,"taps":100},
 "generatedOn":"2026-11-28",
 "history":{"days":28,"first":"2026-10-28","last":"2026-11-28"},
 "schemaVersion":1,
